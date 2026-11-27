@@ -1,2 +1,2 @@
 # Teresapies
-Recipies from Teresa's kitchen, and beyond
+Recipes from Teresa's kitchen, and beyond
